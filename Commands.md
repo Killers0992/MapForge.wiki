@@ -8,3 +8,6 @@
 | mapforge spawnedPrefabs | ``<bundleName>`` | Gets spawned prefabs for specific bundle. |
 | mapforge removePrefab | ``<bundleName>`` ``<id>`` | Removes spawned prefab by id. |
 | mapforge removeAll | | Removes all spawned prefabs. |
+
+# test
+t
