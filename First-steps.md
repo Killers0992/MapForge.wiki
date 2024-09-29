@@ -116,19 +116,39 @@ Starting with MapForge is easy, you need to follow these steps
 
 <details>
 <summary>NW Plugin API</summary>
+
 - Windows - ``%appdata%\SCP Secret Laboratory\PluginAPI\plugins\global or (Your Server Port)\MapForge\Bundles``
 
 - Linux - ``.config\SCP Secret Laboratory\PluginAPI\plugins\global or (Your Server Port)\MapForge\Bundles``
+
 </details>
 
 <details>
 <summary>Exiled</summary>
+
 - Windows - ``%appdata%\EXILED\Plugins\MapForge\Bundles``
 
 - Linux - ``.config\EXILED\Plugins\MapForge\Bundles``
+
 </details>
 
+14. Take your bundle and put in ``Bundles`` folder
 
+15. On server in RemoteAdmin type command ``mapforge listbundles`` if server can see this file.
 
+![image](https://github.com/user-attachments/assets/072b0181-9618-4b16-9dd3-003cfc07d2db)
 
+16. Load bundle ``mapforge loadbundle test``
+
+![image](https://github.com/user-attachments/assets/7663fdf7-8685-470c-bf6f-9a8053c66197)
+
+17. Check available prefabs ``mapforge listprefabs test``
+
+![image](https://github.com/user-attachments/assets/92415259-5cc7-46af-bbaf-2d3f91c45257)
+
+18. Spawn prefab ``mapforge spawnprefab test prefab``
+
+![image](https://github.com/user-attachments/assets/62b5fbda-6c02-4575-be72-95c54923f808)
+
+![image](https://github.com/user-attachments/assets/b789a1fa-2072-4dcc-b8b3-743c6aaa0031)
 
