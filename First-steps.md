@@ -19,11 +19,13 @@ Starting with MapForge is easy, you need to follow these steps
 
 1. Open ``Unity Hub``
 
-2. Go to unity website [link](https://unity.com/releases/editor/whats-new/2021.3.17)
+2. If you are not logged in you need to create ``unity account``
 
-3. Press ``Install``, after seeing popup press ``Open unity hub``
+3. Go to unity website [link](https://unity.com/releases/editor/whats-new/2021.3.17)
 
-4. When your unity hub opens and you will be seeing ``Install unity`` window then press ``Continue``
+4. Press ``Install``, after seeing popup press ``Open unity hub``
+
+5. When your unity hub opens and you will be seeing ``Install unity`` window then press ``Continue``
 </details>
 
 # First project
