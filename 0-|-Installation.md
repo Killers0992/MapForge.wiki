@@ -56,7 +56,7 @@ Starting with MapForge is easy, you need to follow these steps
 
 # Importing MapForge package
 
-1. Download latest ``MapForge.unitypackage`` from [releases](https://github.com/Killers0992/MapForge/releases/latest/download/MapForge.unitypackage)
+1. Download latest ``MapForge.unitypackage`` from [releases](https://github.com/Killers0992/MapForge/releases/latest/download/com.killers0992.mapforge.unitypackage)
 
 2. Grab ``MapForge.unitypackage`` and drop into your project
 
