@@ -76,3 +76,81 @@ Example animates color of primitives
 ![image](https://github.com/user-attachments/assets/086d3e56-1be1-481d-92e0-8acc3519234e)
 
 For advanced tutorials how to use animations or animators you need to search for some youtube videos.
+
+# API
+
+If you want to use API of MapForge you need to reference ``MapForge.API.dll`` which you can get from [here](https://github.com/Killers0992/MapForge/releases/latest/download/MapForge.API.dll)
+
+1 - Loading your bundle.
+```cs
+using MapForge.API;
+using MapForge.API.Models;
+
+if (!MapForgeAPI.TryLoadBundle("bundleName", out BundleInfo bundle))
+{
+    // Add some logging when bundle can't be loaded.
+    return;
+}
+
+// Your code
+```
+
+You can skip loading bundle if you know when bundle is already loaded by using this code.
+
+```cs
+using MapForge.API;
+using MapForge.API.Models;
+
+if (!MapForgeAPI.TryGetBundle(bundleName, out BundleInfo bundle))
+{
+    // Add some logging when specific bundle can't be found
+    return;
+}
+
+// Your code
+```
+
+3 - Spawning prefab
+```cs
+string prefab = "myPrefab";
+
+if (!bundle.ContainsPrefab(prefab))
+{
+    // Add some logging when bundle don't have your prefab.
+    return;
+}
+
+PrefabInfo prefab = bundle.CreatePrefab(prefab);
+
+Vector3 pos = new Vector3(0f, 0f, 0f);
+
+// Prefab will be spawned at position 0, 0, 0 including default rotation and scale.
+prefab.Spawn(pos, Vector3.zero, Vector3.one);
+```
+
+4 - Entire Example
+```cs
+string bundleName = "myBundle";
+string prefabName = "myPrefab";
+
+if (!MapForgeAPI.TryLoadBundle(bundleName, out BundleInfo bundle))
+{
+    // Bundle can't be found in folder MapForge/Bundles
+    return;
+}
+
+if (!bundle.ContainsPrefab(prefabName))
+{
+    // Bundle don't have your prefab.
+    return;
+}
+
+Vector3 pos = new Vector3(0f, 0f, 0f);
+
+PrefabInfo prefab = bundle.CreatePrefab(prefabName);
+
+// Bundle will be spawned at 0, 0, 0 position.
+prefab.Spawn(pos, Vector3.zero, Vector3.one);
+```
+
+
